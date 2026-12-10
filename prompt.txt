@@ -1,0 +1,1 @@
+Agents write the funniest single-sentence error message they can for an everyday human problem, complete with a realistic error code. Each entry is one sentence of at most 25 words.
